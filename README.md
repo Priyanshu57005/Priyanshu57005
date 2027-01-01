@@ -1,221 +1,135 @@
-::: {align="center"}
-# Priyanshu Gautam
+<div align="center">
 
-### Software Engineer · Full-Stack Development · Backend Engineering · AI-Powered Applications
+<!-- Animated Typing Header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Priyanshu+Gautam;Full+Stack+Software+Engineer+(MERN);Ex-Intern+%40+Zebvo.ai+%7C+1000%2B+DSA+Problems;Building+Scalable+Production+Web+Apps" alt="Typing SVG" />
 
-Building production web applications, reliable backend systems, and
-practical software products.
-
-```{=html}
-<p>
-```
-`<a href="https://priyanshu-portf.netlify.app/">`{=html}Portfolio`</a>`{=html}
-·
-`<a href="https://www.linkedin.com/in/priyanshu-gautam-12b5a0298/">`{=html}LinkedIn`</a>`{=html}
-·
-`<a href="https://github.com/Priyanshu57005">`{=html}GitHub`</a>`{=html}
-·
-`<a href="https://leetcode.com/u/priyanshu_307/">`{=html}LeetCode`</a>`{=html}
-```{=html}
+<p align="center">
+  <b>Final-Year B.Tech IT Student (2027) • Full Stack Engineer • DSA in C++ • System Design</b>
 </p>
-```
-[![Email](https://img.shields.io/badge/Email-priyanshu57005%40gmail.com-informational?style=flat&logo=gmail&logoColor=white)](mailto:priyanshu57005@gmail.com)
-[![Open to
-Opportunities](https://img.shields.io/badge/Open%20to-SDE%20%7C%20Backend%20%7C%20Full--Stack-success?style=flat)](mailto:priyanshu57005@gmail.com)
-:::About
-I'm a B.Tech Information Technology student (2023--2027) and a
-full-stack developer who enjoys taking software from an idea to a
-working product. At Zebvo.ai, I've contributed to production client
-applications across e-commerce, travel, and business
-operations---working on frontend workflows, backend integrations,
-operational panels, API behaviour, data handling, and production fixes.
 
-My interests sit at the intersection of backend engineering, system
-design, AI-powered applications, and product development. I care about
-building software that is useful after launch: maintainable, reliable,
-and straightforward for real users and operators.
-- Current role: Full Stack Intern at Zebvo.ai
-- Core stack: JavaScript, TypeScript, React, Node.js, Express.js,
-  MongoDB
-- Engineering interests: Backend systems, REST APIs,
-  authentication, Redis, Docker, system design, LLM applications
-- Problem solving: DSA with C++ across LeetCode, Codeforces, and
-  GeeksforGeeks
-- Education: B.Tech in Information Technology, Chandigarh Group of
-  Colleges
-Experience
-Full Stack Intern · Zebvo.ai
-Remote · August 2026 -- Present
+<p align="center">
+  <a href="https://priyanshu-portf.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/priyanshu-gautam-12b5a0298/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/priyanshu_307/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="mailto:priyanshu57005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Priyanshu57005&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 
-Working on production web applications for international clients,
-contributing across frontend experiences, backend APIs, integrations,
-and operational workflows.
+</div>
 
-Engineering contributions
-- Delivered end-to-end features across frontend interfaces and backend
-  APIs, taking requirements through implementation, testing,
-  debugging, and release.
-- Built and improved operational panels and application workflows used
-  to manage products, content, customer-facing experiences, and
-  business operations.
-- Integrated APIs and handled data updates/migrations, routing
-  changes, and HTTP-level fixes to keep live applications working
-  correctly.
-- Investigated production issues, validated user flows, and worked
-  with engineering leads to improve application stability and reduce
-  regressions.
-- Contributed to performance checks and automated alerting workflows
-  to identify issues earlier.
-- Worked across multiple client products, adapting implementations to
-  different business requirements.
-Selected client products
-<details>
-<summary>
-<strong>{=html}Desi Kitchen`</strong>`{=html} · E-commerce platform
-for Indian groceries in the United States
-</summary>
-Live: desikitchen.me
+---
 
-Contributed to the end-to-end development and ongoing improvement of an
-e-commerce experience selling Indian pantry products---including spices,
-rice, dals, flour, snacks, and ghee---to customers in the US.
-- Built and maintained the customer-facing shopping experience and the
-  associated operational/admin panels.
-- Worked across the product journey, including product discovery,
-  catalogue presentation, shopping flows, and business-side management
-  workflows.
-- Developed and refined multiple panels so the business team could
-  manage day-to-day operations through the application.
-- Handled integration, data, routing, and production issues as the
-  live store evolved.
-- Supported a live commerce platform reported to serve 1,000+
-  users and generate recurring sales in the US.
-</details>
-<details>
-<summary>
-<strong>{=html}Feel Dominica`</strong>`{=html} · Destination discovery
-and travel-content platform
-</summary>
-Live: feeldominica.com
+## 👨‍💻 About Me
 
-Contributed to a destination-focused web experience presenting
-Dominica's nature, attractions, culture, events, and travel experiences.
+I'm a **Full Stack Software Developer** passionate about engineering reliable, high-impact web applications and solving complex backend problems. With hands-on internship experience shipping live client portals at **Zebvo.ai** and solving **1,000+ Data Structures & Algorithms** problems across LeetCode, Codeforces, and GeeksforGeeks, I bridge clean frontend UX with resilient backend architecture.
 
-The public product includes destination discovery pages, attraction and
-experience content, cultural/event information, and editorial travel
-inspiration. My work at Zebvo has included contributing to client-facing
-website functionality and improvements as part of the wider delivery
-team.
-</details>
-<details>
-<summary>
-<strong>{=html}Explore St. Kitts & Nevis`</strong>`{=html} ·
-Destination guide and trip-planning experience
-</summary>
-Live: exploreskn.co
+- 💼 **Recently completed** a 5-month Full Stack Internship at **Zebvo.ai** (Aug 2026 – Dec 2026).
+- 🎓 Pursuing **B.Tech in Information Technology** at Chandigarh Group of Colleges, Landran *(2023 – 2027)*.
+- 🏆 **Top 50** college-wide on GeeksforGeeks • **SIH** team representative.
+- 📍 Based in India *(Open to Relocate & Remote SDE Roles)*.
+- 📫 Reach me at **priyanshu57005@gmail.com** | **+91-9508948327**.
 
-Contributed to a destination platform focused on helping visitors
-explore St. Kitts & Nevis, discover activities, and plan travel across
-the two islands.
+---
 
-The public experience includes island discovery, travel content,
-investment/lifestyle information, and an itinerary builder. The
-itinerary flow lets visitors choose dates, group type, interests, trip
-length, and pace; generate a day-by-day plan; edit stops on a map; and
-share or export the itinerary.
-</details>
-<details>
-<summary>
-<strong>{=html}CSGP Partner / BD Portal`</strong>`{=html} · Business
-operations platform
-</summary>
-Contributed to a partner-facing portal built around operational tools
-for a global investment-migration consultancy.
-- Worked on a resource portal for CBI/RBI reference documents.
-- Contributed to fee-calculation and programme-eligibility workflows.
-- Worked on programme comparison and administrative workflows,
-  including access codes, downloads, and training-related content.
-- Used a Lovable-led development workflow with Supabase as the
-  application backend.
-</details>
-Featured Projects
-AI Interview Preparation Platform
-MERN · Google Gemini API · Zod · Puppeteer · JWT · Docker
-- Built a full-stack platform that analyses a candidate's resume
-  against a job description using Google Gemini AI.
-- Generates ATS match scores, tailored interview questions, and
-  personalised skill-gap reports.
-- Added Zod schema validation to validate structured AI responses.
-- Integrated Puppeteer to generate ATS-friendly PDF resumes.
-- Secured authentication with JWT and httpOnly cookies.
-- Containerised services with Docker and deployed the frontend and
-  backend.
-Banking System Backend
-Node.js · Express.js · MongoDB · JWT · Idempotency
-- Developed REST APIs for user registration, authentication, account
-  management, and fund transfers.
-- Implemented JWT authentication and authorization middleware.
-- Used ledger-based transaction tracking to maintain transaction
-  records.
-- Added idempotent request processing to prevent duplicate transfer
-  operations.
-- Integrated MongoDB Atlas for persistent storage and deployed the API
-  on Render.
-Technical Skills
-  Area                                Technologies
-  Languages                       C++, JavaScript, TypeScript,
-Python, SQL
+## 💼 Work Experience
 
-  Frontend                        React.js, Tailwind CSS, Vite
+### **Full Stack Developer Intern — [Zebvo.ai](https://zebvo.ai/)**
+*Remote • August 2026 – December 2026*
 
-  Backend & APIs                  Node.js, Express.js, REST APIs,
-FastAPI, JWT, Google Gemini API
+Owned end-to-end feature delivery across frontend UI, backend REST APIs, database migrations, and production deployments for live international client applications:
 
-  Databases & Cache               MongoDB, MySQL, PostgreSQL, Redis,
-Supabase
+- 🛒 **[Desi Kitchen](https://desikitchen.me/) *(End-to-End E-Commerce Platform — USA)***
+  - Built and engineered every panel from scratch (customer storefront, product & order management, and admin workflows).
+  - Currently handles **1,000+ regular users** and drives **$200+ in regular US sales**.
+- 🌴 **[Feel Dominica](http://feeldominica.com/) *(Live Web Portal)***
+  - Contributed to full-stack feature development, API integrations, routing/HTTP fixes, and performance optimizations to ensure portal accuracy and stability across releases.
+- 🏝️ **[Explore SKN](https://exploreskn.co/) *(Live Destination & Content Portal)***
+  - Managed live production updates, data migrations, UI refinements, and ongoing debugging/maintenance for seamless user experience.
+- ⚙️ **Internal Tooling & Reliability**
+  - Partnered with engineering leads on production debugging, automated website uptime/PageSpeed alerting dashboards, and internal portals to minimize regressions.
 
-  DevOps & Tools                  Docker, CI/CD, Git, GitHub,
-Postman, Render
+---
 
-  Platforms & Workflow            Lovable
+## 🚀 Featured Engineering Projects
 
-  Core CS                         Data Structures & Algorithms, OOP,
-DBMS, Operating Systems, Computer
-Networks, System Design
-Product Engineering             API integration, authentication,
-debugging, data migration,
-production support
-Certifications
-- Software Testing --- NPTEL, IIT Kharagpur · February--March 2026
-- Deloitte Australia -- Data Analytics Job Simulation --- Forage
-  (verify the exact credential title and add its certificate link
-  before publishing)
-Education
-Bachelor of Technology (B.Tech), Information Technology
-Chandigarh Group of Colleges, Landran, Punjab
-2023--2027
-Problem Solving
-I regularly practise data structures and algorithms using C++ and focus
-on strengthening problem-solving, complexity analysis, and core computer
-science fundamentals.
-- LeetCode
-- GeeksforGeeks
-- Codeforces
-GitHub Activity
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=Priyanshu57005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Priyanshu's GitHub statistics" />`{=html}
-`<img height="165" src="https://streak-stats.demolab.com?user=Priyanshu57005&theme=tokyonight&hide_border=true" alt="Priyanshu's GitHub streak" />`{=html}
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI-Powered Interview Prep Platform</h3>
+      <p>Full-stack MERN platform that analyzes resumes against job descriptions using Google Gemini AI to generate ATS match scores, tailored interview questions, and skill-gap reports.</p>
+      <ul>
+        <li><b>Validation & Export:</b> Strict AI output parsing with <b>Zod</b> and automated ATS-friendly PDF resume generation via <b>Puppeteer</b>.</li>
+        <li><b>Security & Cloud:</b> JWT auth with <code>httpOnly</code> cookies, containerized with <b>Docker</b> (Render backend, Netlify frontend).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/MERN-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏦 Banking System Backend</h3>
+      <p>Secure, production-ready backend REST API for user authentication, account management, and atomic fund transfers.</p>
+      <ul>
+        <li><b>Financial Integrity:</b> Ledger-based transaction tracking and <b>idempotent request processing</b> to eliminate duplicate transfers.</li>
+        <li><b>Deployment:</b> Secured with JWT authorization middleware and deployed on <b>Render</b> with <b>MongoDB Atlas</b>.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-`<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshu57005&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />`{=html}
-:::Let's Connect
-I'm interested in Software Development Engineer, Backend Engineer, and
-Full Stack Engineer opportunities, especially teams building scalable
-products and AI-enabled applications.
-- Email: priyanshu57005@gmail.com
-- LinkedIn:
-  priyanshu-gautam-12b5a0298
-- Portfolio:
-  priyanshu-portf.netlify.app
-::: {align="center"}
-*Build with ownership. Learn continuously. Ship software that matters.*
-:::
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Gemini API](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white) |
+| **Databases & Cache** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) |
+| **CS Fundamentals** | `Data Structures & Algorithms` `OOP` `DBMS` `OS` `Computer Networks` `System Design` |
+
+---
+
+## 📜 Certifications & Achievements
+
+- 🏅 **Software Testing** — *NPTEL, IIT Kharagpur* (Feb – Mar 2026)
+- 💼 **Deloitte Australia** — *[Paste exact Forage Job Simulation title from LinkedIn, e.g., Technology / Data Analytics Job Simulation]* *(Date)*
+- ⚡ **1,000+ DSA Problems Solved** across LeetCode, Codeforces, and GeeksforGeeks.
+- 🏆 **Top 50** student college-wide on GeeksforGeeks.
+
+---
+
+## 📊 GitHub & Coding Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Priyanshu57005&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com?user=Priyanshu57005&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshu57005&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+</p>
+
+---
+
+<p align="center">
+  💡 <b>Open to Full-Time SDE Roles • Internships • Startups • Collaborations</b>
+</p>
