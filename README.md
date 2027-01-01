@@ -11,7 +11,7 @@
 </p>
 
 <!-- Impact Highlights -->
-<h1>5 Mo. Internship &nbsp;•&nbsp; 1,000+ Users &nbsp;•&nbsp; $200+ US Sales &nbsp;•&nbsp; 1,000+ DSA</h1>
+<h1> PRIYANSHU GAUTAM &nbsp;•&nbsp; Having 5 Mo. Internship Experience &nbsp;•&nbsp; Handeled 1,000+ Users  &nbsp;•&nbsp; $200+ US Sales &nbsp;•&nbsp; 1,000+ DSA</h1>
 
 </div>
 
